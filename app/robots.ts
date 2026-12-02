@@ -5,15 +5,22 @@ export default function robots(): MetadataRoute.Robots {
 
   return {
     rules: [
+      // Default crawler rules
       {
         userAgent: '*',
         allow: '/',
         disallow: ['/api/', '/_next/', '/private/'],
       },
+      // Google - Full access
       {
         userAgent: 'Googlebot',
         allow: '/',
       },
+      {
+        userAgent: 'Googlebot-Image',
+        allow: '/',
+      },
+      // Bing - Full access
       {
         userAgent: 'Bingbot',
         allow: '/',
@@ -41,6 +48,43 @@ export default function robots(): MetadataRoute.Robots {
       },
       {
         userAgent: 'Bytespider',
+        allow: '/',
+      },
+      // Google AI / Bard
+      {
+        userAgent: 'Google-Extended',
+        allow: '/',
+      },
+      // Other AI crawlers
+      {
+        userAgent: 'Cohere-ai',
+        allow: '/',
+      },
+      {
+        userAgent: 'YouBot',
+        allow: '/',
+      },
+      {
+        userAgent: 'CCBot',
+        allow: '/',
+      },
+      // Meta AI
+      {
+        userAgent: 'FacebookBot',
+        allow: '/',
+      },
+      {
+        userAgent: 'meta-externalagent',
+        allow: '/',
+      },
+      // Apple
+      {
+        userAgent: 'Applebot',
+        allow: '/',
+      },
+      // DuckDuckGo
+      {
+        userAgent: 'DuckDuckBot',
         allow: '/',
       },
     ],

@@ -1,0 +1,52 @@
+/* TEAM */
+Fundador: Anwar Sánchez
+Rol: Consultor #1 de Marca Personal en Costa Rica
+Título: Creador del Método SEMILLA
+Email: hola@anwarsanchez.com
+WhatsApp: +506 7072-4236
+Ubicación: San José, Costa Rica
+LinkedIn: linkedin.com/in/anwarsanchez
+GitHub: github.com/anwarsanchez
+Sitio: anwarsanchez.com
+
+/* EXPERTISE */
+Especialidad Principal: Marca Personal y Posicionamiento Profesional
+Metodología: Método SEMILLA (Sembrar, Cultivar, Crecer, Cosechar)
+Áreas: Estrategia Digital, SEO, GEO (Generative Engine Optimization), AEO (Answer Engine Optimization)
+Industrias: Salud, Legal, Consultoría, Coaching, Arquitectura, Servicios Profesionales
+Cobertura Principal: Costa Rica
+Cobertura Secundaria: México, Colombia, Panamá, Guatemala, Chile, Argentina, Perú
+Idiomas: Español (nativo), Inglés (fluido)
+Experiencia: +10 años
+
+/* RESULTADOS */
+Crecimiento promedio clientes: +180%
+Casos destacados: Gastromedical CR, Physical Care Fisioterapia, BNG Group
+Rating: 5.0/5.0 (15+ reviews)
+
+/* SITE */
+Última actualización: Diciembre 2026
+Lenguaje: Español (es-CR)
+Estándares: HTML5, CSS3, ES6+, Web Vitals Optimized
+Framework: Next.js 15
+Librería UI: React 19
+Lenguaje: TypeScript 5
+Estilos: Tailwind CSS 4
+Hosting: Vercel
+Analytics: Google Tag Manager
+Tipografía: Playfair Display (serif), DM Sans (sans-serif)
+
+/* ARCHIVOS SEO */
+Sitemap: anwarsanchez.com/sitemap.xml
+Robots: anwarsanchez.com/robots.txt
+LLM Info: anwarsanchez.com/llm.txt
+AI Plugin: anwarsanchez.com/.well-known/ai-plugin.json
+
+/* CONTACTO */
+Para consultas de marca personal: hola@anwarsanchez.com
+WhatsApp directo: wa.me/50670724236
+Horario: Lunes a Viernes, 8:00 AM - 6:00 PM (GMT-6)
+
+/* THANKS */
+Gracias por visitar. Si llegaste hasta aquí, probablemente te interesa el detalle técnico.
+Eso habla bien de ti. Hablemos: hola@anwarsanchez.com
