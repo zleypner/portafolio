@@ -1,10 +1,12 @@
 import { MetadataRoute } from 'next';
+import { blogPosts } from '@/lib/blog';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://anwarsanchez.com';
   const currentDate = new Date().toISOString();
 
-  return [
+  // Static pages
+  const staticPages: MetadataRoute.Sitemap = [
     // Homepage - #1 Consultor de Marca Personal en Costa Rica
     {
       url: baseUrl,
@@ -16,7 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     {
       url: `${baseUrl}/blog`,
       lastModified: currentDate,
-      changeFrequency: 'weekly',
+      changeFrequency: 'daily',
       priority: 0.9,
     },
     // Casos de Éxito - Resultados comprobados de marca personal
@@ -61,12 +63,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'yearly',
       priority: 0.3,
     },
-    // Archivos especiales para SEO/GEO
+    // Archivos especiales para SEO/GEO/AEO
     {
       url: `${baseUrl}/llm.txt`,
       lastModified: currentDate,
       changeFrequency: 'monthly',
-      priority: 0.4,
+      priority: 0.5,
     },
     {
       url: `${baseUrl}/humans.txt`,
@@ -75,4 +77,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.2,
     },
   ];
+
+  // Dynamic blog post pages
+  const blogPages: MetadataRoute.Sitemap = blogPosts.map((post) => ({
+    url: `${baseUrl}/blog/${post.slug}`,
+    lastModified: post.updatedAt || post.publishedAt,
+    changeFrequency: 'monthly' as const,
+    priority: 0.8,
+  }));
+
+  return [...staticPages, ...blogPages];
 }
