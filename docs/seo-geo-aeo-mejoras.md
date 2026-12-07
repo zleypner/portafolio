@@ -38,6 +38,12 @@
 - [x] **ai.txt** en `.well-known/` para descubrimiento por AI
 - [x] **Sitemap actualizado** con archivo ai.txt
 
+### Landing Pages por Profesión
+- [x] **`/marca-personal-medicos`** - Landing completa con FAQPage, caso Gastromedical
+- [x] **`/marca-personal-abogados`** - Landing completa con FAQPage, nota de ética
+- [x] **`/marca-personal-consultores`** - Landing completa con FAQPage, áreas de consultoría
+- [x] **Cada landing incluye**: ProfessionalService Schema, BreadcrumbList, SpeakableSpecification
+
 ---
 
 ## Estado Actual (Diciembre 2026)
@@ -473,6 +479,13 @@ Priorizar artículos que respondan preguntas directas (AEO):
 ---
 
 ## Historial de Cambios
+
+### 2026-12-06 (Fase 3)
+- Creada landing page `/marca-personal-medicos` con Schema completo
+- Creada landing page `/marca-personal-abogados` con Schema completo
+- Creada landing page `/marca-personal-consultores` con Schema completo
+- Cada landing incluye: FAQPage, BreadcrumbList, ProfessionalService, SpeakableSpecification
+- Actualizado sitemap con 3 nuevas landing pages (44 páginas totales)
 
 ### 2026-12-06 (Fase 2)
 - Creado archivo .well-known/ai.txt para mejor descubrimiento por AI
