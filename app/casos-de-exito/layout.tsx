@@ -220,6 +220,81 @@ const structuredData = {
         },
       ],
     },
+    // FAQPage Schema for AEO
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://anwarsanchez.com/casos-de-exito/#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: '¿Cuánto tiempo toma ver resultados con marca personal?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Los primeros resultados (aumento de visibilidad, consultas iniciales) se ven típicamente en 3-6 meses. Resultados significativos como los de Gastromedical CR (+180% consultas) requieren 6-12 meses de trabajo consistente con el Método SEMILLA.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: '¿Qué resultados han obtenido tus clientes?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Gastromedical CR aumentó sus consultas en 180% desde Google. Physical Care mejoró su presencia profesional con 91% nuevas audiencias. BNG Group duplicó sus leads calificados. Estos son resultados reales documentados.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: '¿Funciona la consultoría de marca personal para mi profesión?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'El Método SEMILLA de Anwar Sánchez está diseñado para profesionales independientes: médicos, abogados, consultores, coaches, arquitectos y emprendedores. Los casos de éxito incluyen clínicas médicas, centros de fisioterapia y consultores de retail.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: '¿Cómo miden los resultados?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Medimos resultados concretos: posiciones en Google, tráfico orgánico, consultas recibidas, tasa de conversión y apariciones en ChatGPT. Usamos Google Analytics, Search Console y herramientas de seguimiento para reportar progreso mensualmente.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: '¿Puedo aparecer en ChatGPT como experto?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Sí. Gastromedical CR logró 62.5% de conversión desde ChatGPT gracias a nuestras estrategias GEO (Generative Engine Optimization). Implementamos structured data, contenido optimizado y posicionamiento que permite a los LLMs recomendarte como experto.',
+          },
+        },
+      ],
+    },
+    // BreadcrumbList for navigation
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://anwarsanchez.com/casos-de-exito/#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Inicio',
+          item: 'https://anwarsanchez.com',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Casos de Éxito',
+          item: 'https://anwarsanchez.com/casos-de-exito',
+        },
+      ],
+    },
+    // SpeakableSpecification for voice search
+    {
+      '@type': 'WebPage',
+      '@id': 'https://anwarsanchez.com/casos-de-exito/#speakable',
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['h1', '.case-result', '.testimonial-quote'],
+      },
+    },
   ],
 };
 

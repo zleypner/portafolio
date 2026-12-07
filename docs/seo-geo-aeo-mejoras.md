@@ -29,6 +29,14 @@
 - [x] **SpeakableSpecification** en posts del blog para voice search
 - [x] **HowTo Schema condicional** para artículos "Cómo..."
 - [x] **BreadcrumbList Schema** en cada post
+- [x] **FAQPage Schema** en casos de éxito (5 preguntas sobre resultados)
+- [x] **SpeakableSpecification** en casos de éxito y crecimiento digital
+- [x] **BreadcrumbList Schema** en casos de éxito y crecimiento digital
+- [x] **Offer Schema** en crecimiento digital
+
+### Archivos GEO adicionales
+- [x] **ai.txt** en `.well-known/` para descubrimiento por AI
+- [x] **Sitemap actualizado** con archivo ai.txt
 
 ---
 
@@ -466,7 +474,15 @@ Priorizar artículos que respondan preguntas directas (AEO):
 
 ## Historial de Cambios
 
-### 2026-12-06
+### 2026-12-06 (Fase 2)
+- Creado archivo .well-known/ai.txt para mejor descubrimiento por AI
+- Agregado FAQPage Schema a casos de éxito (5 preguntas)
+- Agregado BreadcrumbList Schema a casos de éxito y crecimiento digital
+- Agregado SpeakableSpecification a casos de éxito y crecimiento digital
+- Agregado Offer Schema a crecimiento digital
+- Actualizado sitemap con .well-known/ai.txt
+
+### 2026-12-06 (Fase 1)
 - Implementado Schema Article completo en posts del blog
 - Actualizado sitemap con 24 posts dinámicos
 - Expandido robots.ts con 30+ AI crawlers

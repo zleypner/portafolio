@@ -150,6 +150,53 @@ const structuredData = {
         },
       ],
     },
+    // BreadcrumbList for navigation
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://anwarsanchez.com/crecimiento-digital/#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Inicio',
+          item: 'https://anwarsanchez.com',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Crecimiento Digital',
+          item: 'https://anwarsanchez.com/crecimiento-digital',
+        },
+      ],
+    },
+    // SpeakableSpecification for voice search
+    {
+      '@type': 'WebPage',
+      '@id': 'https://anwarsanchez.com/crecimiento-digital/#speakable',
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['h1', '.service-description', '.faq-answer'],
+      },
+    },
+    // Offer for rich results
+    {
+      '@type': 'Offer',
+      '@id': 'https://anwarsanchez.com/crecimiento-digital/#offer',
+      itemOffered: {
+        '@id': 'https://anwarsanchez.com/crecimiento-digital/#service',
+      },
+      seller: { '@id': 'https://anwarsanchez.com/#person' },
+      priceSpecification: {
+        '@type': 'PriceSpecification',
+        priceCurrency: 'USD',
+        price: 'Contactar para cotización',
+      },
+      availability: 'https://schema.org/InStock',
+      areaServed: {
+        '@type': 'Country',
+        name: 'Costa Rica',
+      },
+    },
   ],
 };
 
